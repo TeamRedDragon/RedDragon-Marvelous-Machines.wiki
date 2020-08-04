@@ -1,9 +1,20 @@
 Marvelous Machines adds the following content:
 
-== Machines ==
+# Machines
+* [[Planter]]
+* [[Fertilizer]]
+* [[Harvester]]
+* [[Log breaker]]
+* [[Tree cutter]]
+* [[Water treatment plant]]
 * [[Stone breaker]]
+* [[Block breaker]]
+* [[Color extractor]]
 
-== Misc blocks ==
-* Mud block
+# Misc blocks
+* [[Mud block]]
 
-== Fluids ==
+# Fluids
+* [[Sewage]]
+* [[Sludge]]
+* [[Slurry]]
