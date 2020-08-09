@@ -10,6 +10,7 @@ Marvelous Machines adds the following content:
 * [[Stone breaker]]
 * [[Block breaker]]
 * [[Color extractor]]
+* [[Concrete mixer]]
 
 # Misc blocks
 * [[Mud block]]
