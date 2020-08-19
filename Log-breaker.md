@@ -1,4 +1,4 @@
-The log breaker is a simple machine designed to automatically break and collect any log block immediately in front of the machine.
+The log breaker is a simple machine designed to automatically break and collect any **log** block immediately in front of the machine.
 
 ## Build example
 
