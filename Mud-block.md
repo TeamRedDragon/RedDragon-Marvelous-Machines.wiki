@@ -1,6 +1,8 @@
 <p align="center"><img src="images/mud-block.png"/></p>
 
-Mud is a leftover product of recycled [[Sewage]] or other fluids. Mud blocks are slightly slippery, similiar to ice, causing entities to slide.
+A leftover product of recycled [[Sewage]] or other fluids.
+
+Mud blocks are slightly slippery, similiar to ice, causing entities to slide.
 
 ## Usage
 
