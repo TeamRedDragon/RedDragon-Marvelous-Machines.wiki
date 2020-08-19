@@ -1,4 +1,4 @@
-<p align="center"><img src="images/mud-block.gif"/></p>
+<p align="center"><img src="images/mud-block.png"/></p>
 
 Write something useful here! :D
 
