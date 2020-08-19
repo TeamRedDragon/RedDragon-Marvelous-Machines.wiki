@@ -4,4 +4,6 @@ It will check the area of 5x5 blocks in front of the machine for log blocks (at 
 
 ## Build example
 
-<p align="center">![Tree cutter](images/tree-cutter.png)</p>
+<p align="center">
+![Tree cutter](images/tree-cutter.png)
+</p>
