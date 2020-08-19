@@ -4,7 +4,7 @@ It will scan the area of 5x5 blocks in front of the machine for any log block (a
 
 While cutting a tree, the machine will also harvest attached logs and leafs to a maximum distance of 4 blocks outside the 5x5 scan area. This is to properly cut a tree entirely, even if placed at the edge of the 5x5 scan area.
 
-Each harvested block will produce a small amount of [Sewage] that must be manually collected with a bucket or pulled out of the machine. Otherwise it will eventually pause when the tank is full.
+Each harvested block will produce a small amount of [[Sewage]] that must be manually collected with a bucket or pulled out of the machine. Otherwise it will eventually pause when the tank is full.
 
 ## Build example
 
