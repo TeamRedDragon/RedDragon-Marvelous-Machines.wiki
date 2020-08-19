@@ -2,7 +2,7 @@ The log breaker is a simple machine designed to automatically break and collect 
 
 ## Build example
 
-By stacking log breakers you can build a simple tree cutter that will harvest log blocks. 
+By stacking log breakers on top of each other, you can build a simple tree cutter: 
 
 <p align="center"><img src="images/log-breaker.png"/></p>
 
