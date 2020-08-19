@@ -10,4 +10,4 @@ Write something useful here! :D
 
 ## Drying
 
-A mud block will dry after a random amount of time when exposed to sunlight (or any other similiar light source). Dried mud blocks will turn into a mycelium, clay or dirt block. Rain or nearby water prevents the mud block from drying.
+A mud block will dry after a random amount of time when exposed to sunlight (or any other similiar light source). Dried mud blocks will turn into a mycelium, clay or dirt block. Rain or nearby water prevents mud from drying.
