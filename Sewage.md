@@ -1,10 +1,10 @@
-Sewage is produced as a byproduct by a [[Tree cutter]] or [[Harvester]].
-
 <p align="center"><img src="images/sewage.gif"/></p>
+
+Sewage is produced as a byproduct by a [[Tree cutter]] or [[Harvester]].
 
 ## Usage
 
-Sewage can also be recycled in a [[Water treatment plant]] to obtain both a [[Mud block]] and [[Sludge]].
+Sewage can be recycled in a [[Water treatment plant]] to obtain both a [[Mud block]] and [[Sludge]].
 
 ## Vaporization
 
