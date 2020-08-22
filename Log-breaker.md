@@ -1,5 +1,9 @@
 The log breaker is a simple machine designed to automatically break and collect any **log** block immediately in front of the machine.
 
+## Recipe
+
+<p align="center"><img src="images/log-breaker-recipe.png"/></p>
+
 ## Build example
 
 By stacking log breakers on top of each other, you can build a simple tree cutter: 
