@@ -4,4 +4,4 @@ Exceptions to this are all fluids, bedrock and special blocks like the [barrier]
 
 ## Recipe
 
-<p align="center"><img src="images/arbitrary_block-breaker-recipe.png"/></p>
+<p align="center"><img src="images/arbitrary-block-breaker-recipe.png"/></p>
