@@ -1,5 +1,3 @@
-Marvelous Machines adds the following content:
-
 # Machines
 * [[Planter]]
 * [[Fertilizer]]
