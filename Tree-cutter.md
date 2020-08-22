@@ -6,6 +6,10 @@ While cutting a tree, the machine will also harvest attached logs and leafs to a
 
 Each harvested block will produce a small amount of [[Sewage]] that must be manually collected with a bucket or pulled out of the machine. Otherwise it will eventually pause when the tank is full.
 
+## Recipe
+
+<p align="center"><img src="images/tree-cutter-recipe.png"/></p>
+
 ## Build example
 
 <p align="center"><img src="images/tree-cutter.png"/></p>
